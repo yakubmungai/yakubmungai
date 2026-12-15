@@ -8,7 +8,7 @@ Software engineer who builds with AI coding agents: I own the spec, the review, 
 - **Price-book automation**: Python tool that turns a 99-page corporate PDF into an editable Excel workbook and writes new prices back into the PDF. Paid client work (private).
 - **Project KOSMOS**: UF senior capstone. I owned the audit agent in a four-agent LLM system that flew a simulated spacecraft to a Mun landing. ([repo](https://github.com/cjohnson74/KOSMOS))
 
-**Written by hand**
+**Practice**
 - [neetcode-submissions](https://github.com/yakubmungai/neetcode-submissions): my DSA practice, updated as I go
 - [Minesweeper](https://github.com/yakubmungai/Minesweeper): C++ and SFML
 
